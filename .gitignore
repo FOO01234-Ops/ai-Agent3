@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.conda/
+
+# VSCode
+.vscode/
+
+# Model weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Qwen model
+models/Qwen--Qwen3-VL-2B-Instruct*
+
+# YOLO outputs
+runs/
+weights/
+
+# Dataset
+datasets/
+output/
+
+# Video
+*.mp4
+*.avi
+
+# Logs
+*.log
+
+# Cache
+.cache/
